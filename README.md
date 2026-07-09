@@ -12,18 +12,13 @@ AI Provider Connectivity Tester - Check which AI providers are accessible from y
 ## Quick Install
 
 ```bash
-# Clone the repo
+# Clone and install to PATH
 git clone https://github.com/mmallaki/aitest.git ~/aitest
-
-# Add to PATH (run once)
-echo 'export PATH="$HOME/aitest:$PATH"' >> ~/.bashrc
-source ~/.bashrc
-
-# Make executable
-chmod +x ~/aitest/aitest
+sudo cp ~/aitest/aitest /usr/local/bin/aitest
+sudo chmod +x /usr/local/bin/aitest
 ```
 
-Now you can run `aitest` from anywhere:
+Now run `aitest` from anywhere:
 
 ```bash
 aitest              # Test Tier 1 providers (default)
